@@ -1,0 +1,38 @@
+[
+    {
+        "title":"HTML",
+        "imgSrc": "skills/html.png"
+    },
+    {
+        "title":"CSS",
+        "imgSrc": "skills/CSS.jpg"
+    },
+    {
+        "title":"Java Script",
+        "imgSrc": "skills/JS.jpg"
+    },
+    {
+        "title":"React",
+        "imgSrc": "skills/react.jpg"
+    },
+    {
+        "title":"Node",
+        "imgSrc": "skills/node.jpg"
+    },
+    {
+        "title":"Firebase",
+        "imgSrc": "skills/firebase.jpg"
+    },
+    {
+        "title":"GraphQL",
+        "imgSrc": "skills/graphQL.jpg"
+    },
+    {
+        "title":"MongoDB",
+        "imgSrc": "skills/mongoDB.jpg"
+    },
+     {
+        "title":"Figma",
+        "imgSrc": "skills/figma.jpg"
+    }
+]
